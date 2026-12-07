@@ -22,7 +22,6 @@ Father Tom saves these on your phone:
 - your Daily Examen journal entries
 - the verses you save as favorites
 - how many messages you have sent today, for the daily limit
-- today's reflection, so it opens quickly
 - whether you are a supporter and the date you first opened the app, so a one-time supporter message can appear after a week
 
 We cannot see any of it. If your phone backs up apps to your Google account, that backup may include it. That copy sits in your own account under Google's terms, and you can turn it off in your phone's backup settings.
@@ -31,35 +30,32 @@ We cannot see any of it. If your phone backs up apps to your Google account, tha
 
 Father Tom is an AI character. His replies are written by AI from Anthropic, PBC. To write each reply, the app sends Anthropic your new message and your chat so far. It does not send your name, your journal, or your favorite verses. Because the app connects to Anthropic directly, Anthropic also sees your phone's internet address (IP address), as any website you visit would.
 
-Anthropic uses what it receives to write the reply. Under its terms with us, it does not use it to train its AI. It deletes it from its systems within 30 days, unless it needs to keep it longer to look into misuse or to follow the law. Anthropic's privacy policy is at https://www.anthropic.com/legal/privacy.
+Anthropic uses what it receives to write the reply. Under its terms with us, it does not use it to train its AI. It deletes it from its systems within 30 days, unless it needs to keep it longer to look into misuse or to follow the law. Anthropic's privacy policy is at <https://www.anthropic.com/legal/privacy>.
 
 Your messages may say things about your faith, your health, or your family. Please share only what you are comfortable sending this way.
 
 ## The Daily Reflection
 
-Each day the app asks our own reflection server for the day's reflection. That request carries nothing you wrote. Like any internet request, it shows the server your phone's internet address, and our server does not save it. The server runs on Render, a hosting company in the United States, which may keep short technical logs under its privacy policy at https://render.com/privacy.
-
-Our server writes one reflection a day for everyone, using Anthropic's AI and the day's verse. If the app cannot reach our server, it asks Anthropic directly and sends only the day's verse and the season of the Church year.
+The daily verse and Father Tom's reflection on it come with the app, so showing them sends nothing to us or to anyone else.
 
 ## The Supporter Subscription
 
-Father Tom is free. You can choose a monthly supporter subscription, which adds a supporter badge. Google Play takes the payment, and we never see your card or bank details. Google keeps its own record of your payment under its privacy policy at https://policies.google.com/privacy.
+Father Tom is free. You can choose a monthly supporter subscription, which adds a supporter badge. Google Play takes the payment, and we never see your card or bank details. Google keeps its own record of your payment under its privacy policy at <https://policies.google.com/privacy>.
 
-The app uses RevenueCat, Inc. to keep track of supporter status. When the app starts, it connects to RevenueCat with a random ID the app creates, along with your phone type and app version. If you subscribe, RevenueCat also receives your purchase and renewal record from Google Play. It never receives your name or anything you write. RevenueCat's privacy policy is at https://www.revenuecat.com/privacy.
+The app uses RevenueCat, Inc. to keep track of supporter status. When the app starts, it connects to RevenueCat with a random ID the app creates, along with your phone type and app version. If you subscribe, RevenueCat also receives your purchase and renewal record from Google Play. It never receives your name or anything you write. RevenueCat's privacy policy is at <https://www.revenuecat.com/privacy>.
 
 ## App Updates
 
-When Father Tom starts, it asks Expo's update service whether a newer version of the app is ready. Expo is run by 650 Industries, Inc. The request includes a random install ID, your app version, and your phone type. It carries nothing you wrote. Expo's privacy policy is at https://expo.dev/privacy.
+When Father Tom starts, it asks Expo's update service whether a newer version of the app is ready. Expo is run by 650 Industries, Inc. The request includes a random install ID, your app version, and your phone type. It carries nothing you wrote. Expo's privacy policy is at <https://expo.dev/privacy>.
 
 ## Who Receives Your Information
 
-- Anthropic, to write Father Tom's replies and the daily reflection
-- Render, which runs our reflection server
+- Anthropic, to write Father Tom's replies
 - RevenueCat, to keep track of the supporter subscription
 - Google Play, to take payment if you subscribe
 - Expo, to check for app updates
 
-Anthropic, Render, RevenueCat, and Expo work for us as service providers. Google Play handles payments under its own terms with you. We do not sell your information, and we do not share it for advertising.
+Anthropic, RevenueCat, and Expo work for us as service providers. Google Play handles payments under its own terms with you. We do not sell your information, and we do not share it for advertising.
 
 ## How Long It Is Kept
 
@@ -71,7 +67,7 @@ Anthropic, Render, RevenueCat, and Expo work for us as service providers. Google
 ## How to Delete Your Information
 
 - To clear your chat, open the Father Tom tab, tap the circular arrow at the top, and tap Clear.
-- To delete a Daily Examen entry, open the More tab, tap the entry's trash can, and tap Delete. To remove a favorite verse, open the More tab and remove it there.
+- To delete a Daily Examen entry, open the More tab, tap Examen, tap the entry's trash can, and tap Delete. To remove a favorite verse, open the More tab, tap My Verses, and tap the heart next to the verse.
 - Deleting the app deletes everything it kept on your phone.
 - To have your subscription record deleted, email us your Google Play order number. It starts with GPA and is on your Google Play receipt. If you are still subscribed, please cancel in Google Play first.
 - We cannot pick out your messages at Anthropic, because the app sends them without your name or any account. Anthropic deletes them within 30 days.
